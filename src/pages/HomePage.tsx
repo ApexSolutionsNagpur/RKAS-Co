@@ -644,7 +644,15 @@ function Calendar({ p }: { p: any }) {
     <section className="lg-section lg-tint" id="tax-calendar">
       <div className="lg-wrap">
         <Reveal variant="heading" className="lg-head-row">
-          <div><h2 className="lg-h2">{p?.title || "Filing dates"}</h2><span className="lg-h2-rule" /></div>
+          <div>
+            <h2 className="lg-h2">{p?.title || "Upcoming Statutory Due Dates – 2027"}</h2>
+            <span className="lg-h2-rule" />
+            {p?.subtitle && (
+              <p style={{ margin: "12px 0 0", fontSize: "15.5px", color: "#4b5a8a" }}>
+                {p.subtitle}
+              </p>
+            )}
+          </div>
           <div className="lg-filters" role="group" aria-label="Filter by authority">
             {["All", "GSTN", "CBDT", "MCA"].map((a) => (
               <button key={a} type="button" aria-pressed={auth === a} className={auth === a ? "on" : ""} onClick={() => setAuth(a)}>{a}</button>
@@ -658,7 +666,14 @@ function Calendar({ p }: { p: any }) {
               {rows.map((d, i) => (
                 <tr key={`${auth}-${i}`}>
                   <td className="lg-date">{d.date}</td>
-                  <td>{d.title}</td>
+                  <td>
+                    <div>{d.title}</div>
+                    {d.note && (
+                      <div style={{ fontSize: "13px", color: "#4b5a8a", marginTop: "3px" }}>
+                        {d.note}
+                      </div>
+                    )}
+                  </td>
                   <td>{d.form}</td>
                   <td>{d.authority}</td>
                 </tr>
@@ -666,6 +681,9 @@ function Calendar({ p }: { p: any }) {
             </tbody>
           </table>
         </div>
+        <p style={{ margin: "24px 0 0", fontSize: "13.5px", color: "#4b5a8a", lineHeight: 1.6 }}>
+          <strong>Note:</strong> Reflects the Income-tax Act, 2025 &amp; new Income-tax Rules effective 1 April 2026. MCA dates assume an AGM held on 30 September 2027; actual deadlines depend on the AGM date and company category. <em>Due dates are subject to government notifications and extensions. Please verify applicable deadlines on the respective government portals.</em>
+        </p>
       </div>
     </section>
   );

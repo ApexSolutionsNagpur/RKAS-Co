@@ -97,7 +97,7 @@ export function TemplateServicesDropdown({
     : isDark
     ? "#38bdf8"
     : isLedger
-    ? "#2338e8"
+    ? "#0b1b4d"
     : isClassic
     ? "var(--wb-accent, #b45309)"
     : isMinimal
@@ -117,7 +117,7 @@ export function TemplateServicesDropdown({
     ? "#f4f4f5"
     : "rgba(15, 110, 86, 0.08)";
 
-  const hoverColor = isLedger ? "#2338e8" : !isDark ? "var(--wb-primary, #0f6e56)" : undefined;
+  const hoverColor = isLedger ? "#0b1b4d" : !isDark ? "var(--wb-primary, #0f6e56)" : undefined;
 
   const actionText = menuConfig.bottomLinkText || "Book Consultation";
   const actionNotice =

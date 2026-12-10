@@ -9,9 +9,10 @@ export interface SharedServiceItem {
 export interface SharedTaxDueDate {
   date: string;
   title: string;
+  note?: string;
   form: string;
   authority: "GSTN" | "CBDT" | "MCA" | "EPFO";
-  category: "Monthly" | "Annual" | "Statutory";
+  category: "Monthly" | "Quarterly" | "Annual" | "Statutory";
 }
 
 export interface SharedClientReview {
@@ -110,14 +111,14 @@ export const SHARED_SERVICES: SharedServiceItem[] = [
     title: "Direct Tax & ITR Assessments",
     category: "Taxation",
     description: "Corporate and individual income tax returns, TDS/TCS quarterly statements, Advance Tax scheduling, and assessment hearings.",
-    scopeList: ["ITR-1 through ITR-6 Preparation", "TDS Quarterly Filing (Form 24Q / 26Q)", "Advance Tax Estimation Computations", "Section 143/148 Notice Advisory"],
+    scopeList: ["ITR-1 through ITR-6 Preparation", "TDS Quarterly Filing (Forms 138 / 140 / 144)", "Advance Tax Estimation Computations", "Tax Notice & Assessment Advisory"],
   },
   {
     id: "statutory-audit",
     title: "Audit & Statutory Assurance",
     category: "Audit & Assurance",
-    description: "Statutory audits under Companies Act 2013, Tax Audits under Section 44AB, internal control evaluations, and management reporting.",
-    scopeList: ["Section 44AB Tax Audit & Form 3CD", "Companies Act 2013 Statutory Audit", "Internal Financial Controls (IFC) Review", "Stock & Fixed Assets Verification"],
+    description: "Statutory audits under Companies Act 2013, Tax Audits under Income-tax Act, 2025, internal control evaluations, and management reporting.",
+    scopeList: ["Tax Audit & Form 26 Filing", "Companies Act 2013 Statutory Audit", "Internal Financial Controls (IFC) Review", "Stock & Fixed Assets Verification"],
   },
   {
     id: "company-incorporation",
@@ -144,44 +145,58 @@ export const SHARED_SERVICES: SharedServiceItem[] = [
 
 export const SHARED_TAX_DATES: SharedTaxDueDate[] = [
   {
-    date: "30 SEP 2026",
+    date: "30 SEP 2027",
     title: "Tax Audit Report Filing",
-    form: "Form 3CA / 3CB-3CD",
+    note: "FY 2026–27 · Income-tax Act, 2025",
+    form: "Form 26",
     authority: "CBDT",
     category: "Statutory",
   },
   {
-    date: "07 OCT 2026",
-    title: "TDS / TCS Deposit Challan",
-    form: "Challan ITNS 281",
+    date: "07 OCT 2027",
+    title: "TDS / TCS Deposit (September)",
+    note: "FY 2027–28 · Monthly deposit",
+    form: "Tax Payment Challan",
     authority: "CBDT",
     category: "Monthly",
   },
   {
-    date: "11 OCT 2026",
-    title: "GSTR-1 Monthly Return",
-    form: "Outward Supplies Return",
+    date: "11 OCT 2027",
+    title: "GSTR-1 Monthly Return (September)",
+    note: "FY 2027–28 · Monthly GST (QRMP quarterly due 13th)",
+    form: "GSTR-1",
     authority: "GSTN",
     category: "Monthly",
   },
   {
-    date: "20 OCT 2026",
-    title: "GSTR-3B Summary Return",
-    form: "Monthly Tax Settlement",
+    date: "20 OCT 2027",
+    title: "GSTR-3B Monthly Return (September)",
+    note: "FY 2027–28 · Monthly GST (QRMP quarterly due 22nd / 24th)",
+    form: "GSTR-3B",
     authority: "GSTN",
     category: "Monthly",
   },
   {
-    date: "31 OCT 2026",
+    date: "31 OCT 2027",
     title: "Quarterly TDS Return (Q2)",
-    form: "Form 24Q / 26Q",
+    note: "FY 2027–28 · Jul–Sep quarter",
+    form: "Forms 138 / 140 / 144",
     authority: "CBDT",
-    category: "Monthly",
+    category: "Quarterly",
   },
   {
-    date: "30 NOV 2026",
-    title: "ROC Annual Return Submission",
-    form: "Form AOC-4 & MGT-7",
+    date: "30 OCT 2027",
+    title: "ROC Financial Statements Filing",
+    note: "FY 2026–27 · Assumes AGM on 30 Sep 2027",
+    form: "AOC-4",
+    authority: "MCA",
+    category: "Annual",
+  },
+  {
+    date: "29 NOV 2027",
+    title: "ROC Annual Return Filing",
+    note: "FY 2026–27 · Assumes AGM on 30 Sep 2027",
+    form: "MGT-7 / MGT-7A",
     authority: "MCA",
     category: "Annual",
   },

@@ -137,8 +137,8 @@ export function getDefaultWebsiteConfig(firmId: string, templateId: TemplateId =
             enabled: true,
             order: 2,
             props: {
-              title: "Upcoming Statutory Due Dates",
-              subtitle: "Stay ahead of your GST, TDS and ROC filing deadlines.",
+              title: "Upcoming Statutory Due Dates – 2027",
+              subtitle: "Calendar year 2027 · Standard statutory due dates · India (FY 2026–27 compliance cycle).",
             },
           },
           {

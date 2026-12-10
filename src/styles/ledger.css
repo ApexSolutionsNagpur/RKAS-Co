@@ -1,6 +1,6 @@
 .ledger-root {
-  --lg-blue: #2338e8;
-  --lg-blue-deep: #1626a8;
+  --lg-blue: #0b1b4d;
+  --lg-blue-deep: #071238;
   --lg-navy: #0b1b4d;
   --lg-pale: #dde3ff;
   --lg-fog: #eef0f7;
@@ -73,7 +73,7 @@
 .lg-index-body p { margin: 0 0 20px; max-width: 62ch; font-size: 18px; color: #3a4a7c; }
 .lg-index-body .lg-solid-btn { margin-bottom: 32px; }
 .lg-solid-btn { display: inline-flex; gap: 8px; align-items: center; padding: 13px 20px; background: var(--lg-navy); color: #fff; border: 0; border-radius: 4px; font: 700 15px var(--lg-sans); cursor: pointer; }
-.lg-solid-btn:hover { background: var(--lg-blue); }
+.lg-solid-btn:hover { background: var(--lg-blue-deep); }
 
 /* table */
 .lg-filters { display: flex; gap: 8px; margin-bottom: 40px; }
@@ -83,7 +83,7 @@
 .lg-table { width: 100%; border-collapse: collapse; min-width: 560px; }
 .lg-table th { text-align: left; font-size: 14px; font-weight: 700; color: #4b5a8a; padding: 0 16px 14px 0; border-bottom: 2px solid var(--lg-navy); }
 .lg-table td { padding: 20px 16px 20px 0; border-bottom: 1px solid #c8cfe8; font-size: 16.5px; vertical-align: top; }
-.lg-table tbody tr:hover td { background: rgba(35,56,232,.05); }
+.lg-table tbody tr:hover td { background: rgba(11,27,77,.05); }
 .lg-date { font: 600 20px var(--lg-serif); white-space: nowrap; color: var(--lg-blue); }
 
 /* quotes */
@@ -101,7 +101,7 @@
 .lg-cta .lg-wrap { display: flex; justify-content: space-between; align-items: center; gap: 40px; flex-wrap: wrap; }
 .lg-cta h2 { margin: 0; font: 600 clamp(40px, 6vw, 88px)/.98 var(--lg-serif); letter-spacing: -.04em; max-width: 12ch; }
 .lg-cta-btn { display: inline-flex; gap: 10px; align-items: center; padding: 20px 32px; background: #fff; color: var(--lg-blue); font: 700 18px var(--lg-sans); text-decoration: none; border-radius: 4px; }
-.lg-cta-btn:hover { background: var(--lg-navy); color: #fff; }
+.lg-cta-btn:hover { background: var(--lg-pale); color: var(--lg-navy); }
 
 /* contact */
 .lg-contact { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: start; }
