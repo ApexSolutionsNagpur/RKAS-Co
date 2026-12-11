@@ -6,7 +6,7 @@ export const BrandingSchema = z.object({
   tagline: z.string().default(""),
   registrationNumber: z.string().default("Firm Reg. No. XXXXXX"),
   phone: z.string().default("+91 77438 59000"),
-  email: z.string().default("office@example-cafirm.com"),
+  email: z.string().default("carkas.co@gmail.com"),
   address: z.string().default("102A, SHREYAS, PLOT NO. 277, Shankar Nagar, Dharampeth, Nagpur, Maharashtra 440010"),
   workingHours: z.string().default("Mon – Sat: 10:00 AM – 6:30 PM"),
   logoUrl: z.string().optional().default(""),

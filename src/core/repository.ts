@@ -21,7 +21,7 @@ export function getDefaultWebsiteConfig(firmId: string, templateId: TemplateId =
       tagline: "Chartered Accountants & Financial Advisors",
       registrationNumber: "Firm Reg. No. XXXXXX",
       phone: "+91 77438 59000",
-      email: "office@example-cafirm.com",
+      email: "carkas.co@gmail.com",
       address: "102A, SHREYAS, PLOT NO. 277, Shankar Nagar, Dharampeth, Nagpur, Maharashtra 440010",
       workingHours: "Mon – Sat: 10:00 AM – 6:30 PM",
       logoUrl: "/logo.png",
